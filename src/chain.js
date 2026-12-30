@@ -1,0 +1,1 @@
+export const GIWA_SEPOLIA={id:91342,name:"GIWA Sepolia",nativeCurrency:{name:"Ether",symbol:"ETH",decimals:18},rpcUrls:{default:{http:["https://rpc.testnet.giwa.io"]}}};export const SDK_VERSION="0.4.4";export const PREFERRED_OWNER_FEE_PERCENT=1.5;
